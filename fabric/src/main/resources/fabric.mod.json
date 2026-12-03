@@ -16,12 +16,11 @@
     "environment": "*",
     "entrypoints": {
         "main": [
-            "com.example.examplemod.ExampleMod"
+            "net.ron.zam.ZAMModFabric"
         ]
     },
     "mixins": [
-        "${mod_id}.mixins.json",
-        "${mod_id}.fabric.mixins.json"
+        "zam.mixins.json"
     ],
     "depends": {
         "fabricloader": ">=${fabric_loader_version}",
