@@ -1,4 +1,4 @@
-package com.example.examplemod.platform.services;
+package net.ron.zam.platform.services;
 
 public interface IPlatformHelper {
 

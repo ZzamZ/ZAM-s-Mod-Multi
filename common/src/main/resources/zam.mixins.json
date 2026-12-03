@@ -5,7 +5,7 @@
   "compatibilityLevel": "JAVA_25",
   "mixins": [],
   "client": [
-    "MixinTitleScreen"
+    "net.ron.zam.mixin.MixinMinecraft"
   ],
   "server": [],
   "injectors": {
@@ -15,3 +15,4 @@
     "requireAnnotations": true
   }
 }
+

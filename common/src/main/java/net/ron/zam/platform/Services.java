@@ -1,7 +1,7 @@
-package com.example.examplemod.platform;
+package net.ron.zam.platform;
 
 import com.example.examplemod.Constants;
-import com.example.examplemod.platform.services.IPlatformHelper;
+import net.ron.zam.platform.services.IPlatformHelper;
 
 import java.util.ServiceLoader;
 
