@@ -126,8 +126,7 @@ public class ZAMModNeoForgeClient {
                             ZAMBlocks.MARINERS_FORTUNE.get().defaultBlockState().setValue(ChestBlock.FACING, Direction.SOUTH));
                     renderer = new BlockEntityWithoutLevelRenderer(dispatcher, minecraft.getEntityModels()) {
                         @Override
-                        public void renderByItem(ItemStack stack, ItemDisplayContext mode, PoseStack pose,
-                                                 MultiBufferSource buffers, int light, int overlay) {
+                        public void renderByItem(ItemStack stack, ItemDisplayContext mode, PoseStack pose, MultiBufferSource buffers, int light, int overlay) {
                             dispatcher.renderItem(fortune, pose, buffers, light, overlay);
                         }
                     };
