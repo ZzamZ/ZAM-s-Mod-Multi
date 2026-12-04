@@ -1,0 +1,10 @@
+{
+  "comparator_output": 2,
+  "description": {
+    "translate": "jukebox_song.zam.cod_zombies_speed_cola"
+  },
+  "length_in_seconds": 30.0,
+  "sound_event": {
+    "sound_id": "zam:cod_zombies.speed_cola"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "comparator_output": 2,
+  "description": {
+    "translate": "jukebox_song.zam.cod_zombies_shepherd_of_fire"
+  },
+  "length_in_seconds": 452.0,
+  "sound_event": {
+    "sound_id": "zam:cod_zombies.shepherd_of_fire"
+  }
+}

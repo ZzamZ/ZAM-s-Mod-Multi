@@ -1,0 +1,10 @@
+{
+  "comparator_output": 2,
+  "description": {
+    "translate": "jukebox_song.zam.cod_zombies_whos_who"
+  },
+  "length_in_seconds": 63.0,
+  "sound_event": {
+    "sound_id": "zam:cod_zombies.whos_who"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "zam:fairy_lantern",
+  "key": {
+    "D": "minecraft:cyan_dye",
+    "G": "minecraft:glow_berries",
+    "L": "minecraft:leaf_litter",
+    "R": [
+      "minecraft:resin_clump",
+      "minecraft:honeycomb"
+    ]
+  },
+  "pattern": [
+    "LGL",
+    "LDL",
+    "LRL"
+  ],
+  "result": {
+    "count": 4,
+    "id": "zam:cyan_fairy_lantern"
+  }
+}

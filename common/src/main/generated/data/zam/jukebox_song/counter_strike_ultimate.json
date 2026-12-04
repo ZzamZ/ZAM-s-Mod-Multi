@@ -1,0 +1,10 @@
+{
+  "comparator_output": 3,
+  "description": {
+    "translate": "jukebox_song.zam.counter_strike_ultimate"
+  },
+  "length_in_seconds": 190.0,
+  "sound_event": {
+    "sound_id": "zam:counter_strike.ultimate"
+  }
+}

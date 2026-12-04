@@ -1,0 +1,10 @@
+{
+  "gives": {
+    "id": "zam:sea_jelly"
+  },
+  "max_uses": 5,
+  "wants": {
+    "count": 2,
+    "id": "minecraft:emerald"
+  }
+}

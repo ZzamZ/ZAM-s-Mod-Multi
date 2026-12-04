@@ -1,0 +1,16 @@
+{
+  "given_item_modifier": {
+    "type": "zam:random_item_from_tag",
+    "tag": "#zam:cases"
+  },
+  "gives": {
+    "id": "zam:minecraft_case"
+  },
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 12,
+    "id": "minecraft:emerald"
+  },
+  "xp": 30
+}

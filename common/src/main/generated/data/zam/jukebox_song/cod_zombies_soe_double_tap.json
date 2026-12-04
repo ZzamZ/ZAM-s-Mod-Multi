@@ -1,0 +1,10 @@
+{
+  "comparator_output": 2,
+  "description": {
+    "translate": "jukebox_song.zam.cod_zombies_soe_double_tap"
+  },
+  "length_in_seconds": 51.0,
+  "sound_event": {
+    "sound_id": "zam:cod_zombies.soe_double_tap"
+  }
+}

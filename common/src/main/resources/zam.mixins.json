@@ -1,18 +1,29 @@
 {
   "required": true,
-  "minVersion": "0.8",
-  "package": "com.example.examplemod.mixin",
+  "package": "net.ron.zam.mixin",
   "compatibilityLevel": "JAVA_25",
-  "mixins": [],
-  "client": [
-    "net.ron.zam.mixin.MixinMinecraft"
+  "mixins": [
+    "BowSoundMixin",
+    "DoubleCatchFishingHookMixin",
+    "FishingHookSoundMixin",
+    "FishingRodSoundMixin",
+    "ItemCosmeticMixin",
+    "ItemStackCosmeticMixin",
+    "JukeboxBlockEntityMixin",
+    "JukeboxBlockMixin",
+    "LivingEntityMixin",
+    "MaceAttackSoundMixin",
+    "MaceSoundMixin",
+    "ReelingFishingHookMixin"
   ],
-  "server": [],
   "injectors": {
     "defaultRequire": 1
   },
   "overwrites": {
     "requireAnnotations": true
-  }
+  },
+  "client": [
+    "BundleMouseActionsMixin",
+    "ParrotMixin"
+  ]
 }
-

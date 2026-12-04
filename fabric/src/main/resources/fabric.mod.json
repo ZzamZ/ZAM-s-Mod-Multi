@@ -1,35 +1,37 @@
 {
-    "schemaVersion": 1,
-    "id": "${mod_id}",
-    "version": "${version}",
-    "name": "${mod_name}",
-    "description": "${description}",
-    "authors": [
-        "${mod_author}"
-    ],
-    "contact": {
-        "homepage": "https://fabricmc.net/",
-        "sources": "https://github.com/FabricMC/fabric-example-mod"
-    },
-    "license": "${license}",
-    "icon": "${mod_id}.png",
-    "environment": "*",
-    "entrypoints": {
-        "main": [
-            "net.ron.zam.ZAMModFabric"
-        ]
-    },
-    "mixins": [
-        "zam.mixins.json"
-    ],
-    "depends": {
-        "fabricloader": ">=${fabric_loader_version}",
-        "fabric-api": "*",
-        "minecraft": "~${minecraft_version}",
-        "java": ">=${java_version}"
-    },
-    "suggests": {
-        "another-mod": "*"
-    }
+	"schemaVersion": 1,
+	"id": "zam",
+	"version": "${version}",
+	"name": "ZAM's Mod",
+	"description": "A mod of features I enjoy",
+	"authors": [
+		"ZAM"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/zam/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "net.ron.zam.ZAMModFabric"
+		],
+		"client": [
+			"net.ron.zam.ZAMModFabricClient"
+		],
+		"fabric-datagen": [
+			"net.ron.zam.ZAMModDataGenerator"
+		]
+	},
+	"mixins": [
+		"zam.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
 }
-  

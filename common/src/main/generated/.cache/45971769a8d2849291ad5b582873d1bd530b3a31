@@ -1,0 +1,6 @@
+// 26.3	-999999999-01-01T00:00:00	ZAM's Mod/Tags for minecraft:block
+4c5a4132e8feb7bf2b4f3586411271b164e521a4 data/minecraft/tags/block/mineable/axe.json
+aef20a2830056675e77af914540cd8dcca1b1fb9 data/minecraft/tags/block/mineable/hoe.json
+89a268219feeb114ef23edd2363884981c4d86b2 data/minecraft/tags/block/mineable/pickaxe.json
+31cc6e7ab5897db48b9c6d0f7f02896f90865c5c data/minecraft/tags/block/mineable/shovel.json
+31cc6e7ab5897db48b9c6d0f7f02896f90865c5c data/minecraft/tags/block/sand.json

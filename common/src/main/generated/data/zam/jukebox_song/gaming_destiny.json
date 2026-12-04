@@ -1,0 +1,10 @@
+{
+  "comparator_output": 1,
+  "description": {
+    "translate": "jukebox_song.zam.gaming_destiny"
+  },
+  "length_in_seconds": 204.0,
+  "sound_event": {
+    "sound_id": "zam:gaming.destiny"
+  }
+}

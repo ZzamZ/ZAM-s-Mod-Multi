@@ -1,0 +1,10 @@
+{
+  "comparator_output": 2,
+  "description": {
+    "translate": "jukebox_song.zam.cod_zombies_pack_a_punch"
+  },
+  "length_in_seconds": 132.0,
+  "sound_event": {
+    "sound_id": "zam:cod_zombies.pack_a_punch"
+  }
+}

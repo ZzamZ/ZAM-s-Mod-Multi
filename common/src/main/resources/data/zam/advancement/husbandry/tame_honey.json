@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:husbandry/whole_pack",
+  "display": {
+    "icon": {
+      "id": "minecraft:honey_bottle"
+    },
+    "title": {
+      "text": "Home is Where the Honey is!"
+    },
+    "description": {
+      "text": "A best friend to many that will forever be remembered"
+    }
+  },
+  "criteria": {
+    "tamed_honey": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:components": {
+              "minecraft:wolf/variant": "zam:honey"
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    ["tamed_honey"]
+  ]
+}

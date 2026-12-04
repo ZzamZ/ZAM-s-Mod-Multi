@@ -1,0 +1,10 @@
+{
+  "gives": {
+    "id": "zam:case_key"
+  },
+  "max_uses": 3,
+  "wants": {
+    "count": 18,
+    "id": "minecraft:emerald"
+  }
+}

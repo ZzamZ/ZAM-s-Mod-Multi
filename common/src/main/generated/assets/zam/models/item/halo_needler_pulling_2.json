@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "zam:item/halo_needler_pulling_2"
+  }
+}

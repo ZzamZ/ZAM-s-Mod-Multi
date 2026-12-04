@@ -1,36 +1,41 @@
 package net.ron.zam.platform.services;
 
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.inventory.MenuType;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.block.state.BlockState;
+
+import java.util.function.BiFunction;
+import java.util.function.Supplier;
+
+import net.minecraft.core.Registry;
+import net.minecraft.resources.Identifier;
+import net.ron.zam.util.casesystem.CaseEntry;
+import net.ron.zam.common.gui.cases.CaseMenu;
+import net.ron.zam.common.gui.record_rack.RecordRackMenu;
+import net.ron.zam.util.RegistryEntry;
+
 public interface IPlatformHelper {
 
-    /**
-     * Gets the name of the current platform
-     *
-     * @return The name of the current platform.
-     */
-    String getPlatformName();
-
-    /**
-     * Checks if a mod with the given id is loaded.
-     *
-     * @param modId The mod to check if it is loaded.
-     * @return True if the mod is loaded, false otherwise.
-     */
     boolean isModLoaded(String modId);
 
-    /**
-     * Check if the game is currently in a development environment.
-     *
-     * @return True if in a development environment, false otherwise.
-     */
-    boolean isDevelopmentEnvironment();
+    void sendToServer(CustomPacketPayload payload);
 
-    /**
-     * Gets the name of the environment type as a string.
-     *
-     * @return The name of the environment type.
-     */
-    default String getEnvironmentName() {
+    void sendToPlayer(ServerPlayer player, CustomPacketPayload payload);
 
-        return isDevelopmentEnvironment() ? "development" : "production";
-    }
+    <T extends BlockEntity> BlockEntityType<T> createBlockEntityType(BiFunction<BlockPos, BlockState, T> factory, Block... blocks);
+
+    MenuType<CaseMenu> createCaseMenuType();
+
+    MenuType<RecordRackMenu> createRecordRackMenuType();
+
+    void openCaseMenu(ServerPlayer player, CaseEntry entry, Component title);
+
+
+    <B, T extends B> RegistryEntry<T> register(Registry<B> registry, Identifier id, Supplier<T> factory);
 }

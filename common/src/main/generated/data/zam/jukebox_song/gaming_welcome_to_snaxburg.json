@@ -1,0 +1,10 @@
+{
+  "comparator_output": 1,
+  "description": {
+    "translate": "jukebox_song.zam.gaming_welcome_to_snaxburg"
+  },
+  "length_in_seconds": 139.0,
+  "sound_event": {
+    "sound_id": "zam:gaming.welcome_to_snaxburg"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "comparator_output": 8,
+  "description": {
+    "translate": "jukebox_song.zam.halo_flood_theme"
+  },
+  "length_in_seconds": 88.0,
+  "sound_event": {
+    "sound_id": "zam:halo.flood_theme"
+  }
+}

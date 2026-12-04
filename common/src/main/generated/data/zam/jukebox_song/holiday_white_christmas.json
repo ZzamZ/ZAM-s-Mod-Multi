@@ -1,0 +1,10 @@
+{
+  "comparator_output": 10,
+  "description": {
+    "translate": "jukebox_song.zam.holiday_white_christmas"
+  },
+  "length_in_seconds": 184.0,
+  "sound_event": {
+    "sound_id": "zam:holiday.white_christmas"
+  }
+}
