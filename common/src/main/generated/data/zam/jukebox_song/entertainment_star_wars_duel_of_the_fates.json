@@ -1,0 +1,10 @@
+{
+  "comparator_output": 1,
+  "description": {
+    "translate": "jukebox_song.zam.entertainment_star_wars_duel_of_the_fates"
+  },
+  "length_in_seconds": 254.0,
+  "sound_event": {
+    "sound_id": "zam:entertainment.star_wars_duel_of_the_fates"
+  }
+}

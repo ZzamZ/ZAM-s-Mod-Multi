@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_record_for_entertainment_case": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#zam:entertainment_music_discs"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "zam:entertainment_case"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_record_for_entertainment_case"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "zam:entertainment_case"
+    ]
+  }
+}

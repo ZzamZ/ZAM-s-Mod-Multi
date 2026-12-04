@@ -1,0 +1,4 @@
+{
+  "parent": "zam:item/hxh_gons_fishing_rod",
+  "textures": { "layer0": "zam:item/hxh_gons_fishing_rod_cast" }
+}

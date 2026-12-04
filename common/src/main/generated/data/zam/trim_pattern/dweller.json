@@ -1,0 +1,8 @@
+{
+  "asset_id": "zam:dweller",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.zam.dweller"
+  },
+  "template_item": "zam:dweller_armor_trim_smithing_template"
+}

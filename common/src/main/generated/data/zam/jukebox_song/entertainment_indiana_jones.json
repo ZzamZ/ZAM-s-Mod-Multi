@@ -1,0 +1,10 @@
+{
+  "comparator_output": 1,
+  "description": {
+    "translate": "jukebox_song.zam.entertainment_indiana_jones"
+  },
+  "length_in_seconds": 305.0,
+  "sound_event": {
+    "sound_id": "zam:entertainment.indiana_jones"
+  }
+}

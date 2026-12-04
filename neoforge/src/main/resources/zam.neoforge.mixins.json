@@ -1,0 +1,12 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "net.ron.zam.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "client": [
+        "ItemRendererCosmeticMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

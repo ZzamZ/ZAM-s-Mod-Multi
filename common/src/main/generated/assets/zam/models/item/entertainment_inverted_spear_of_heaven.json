@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "zam:item/entertainment_inverted_spear_of_heaven"
+  }
+}

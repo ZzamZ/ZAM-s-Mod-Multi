@@ -1,0 +1,10 @@
+{
+  "comparator_output": 1,
+  "description": {
+    "translate": "jukebox_song.zam.gaming_rdr2_a_quiet_time"
+  },
+  "length_in_seconds": 323.0,
+  "sound_event": {
+    "sound_id": "zam:gaming.rdr2_a_quiet_time"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "zam:fairy_lantern",
+  "key": {
+    "D": {
+      "item": "minecraft:light_blue_dye"
+    },
+    "G": {
+      "item": "minecraft:glow_berries"
+    },
+    "L": {
+      "tag": "zam:fairy_lantern_leaves"
+    },
+    "R": {
+      "tag": "zam:fairy_lantern_resin"
+    }
+  },
+  "pattern": [
+    "LGL",
+    "LDL",
+    "LRL"
+  ],
+  "result": {
+    "count": 4,
+    "id": "zam:light_blue_fairy_lantern"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "zam:item/minecraft_echo_of_the_valley",
+  "textures": { "layer0": "zam:item/minecraft_echo_of_the_valley_pulling_1" }
+}

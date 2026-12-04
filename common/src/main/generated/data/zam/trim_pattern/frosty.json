@@ -1,0 +1,8 @@
+{
+  "asset_id": "zam:frosty",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.zam.frosty"
+  },
+  "template_item": "zam:frosty_armor_trim_smithing_template"
+}

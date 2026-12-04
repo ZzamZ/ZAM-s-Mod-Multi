@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:honeycomb",
+    {
+      "id": "minecraft:resin_clump",
+      "required": false
+    }
+  ]
+}

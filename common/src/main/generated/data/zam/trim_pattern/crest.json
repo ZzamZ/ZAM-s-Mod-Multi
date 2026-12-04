@@ -1,0 +1,8 @@
+{
+  "asset_id": "zam:crest",
+  "decal": false,
+  "description": {
+    "translate": "trim_pattern.zam.crest"
+  },
+  "template_item": "zam:crest_armor_trim_smithing_template"
+}

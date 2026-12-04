@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/dirt_path",
+  "textures": {
+    "particle": "minecraft:block/sand",
+    "top": "zam:block/sand_path_top",
+    "side": "zam:block/sand_path_side",
+    "bottom": "minecraft:block/sand"
+  }
+}

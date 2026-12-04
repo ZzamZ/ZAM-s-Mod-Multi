@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "zam:item/record_sleeve_empty" },
+  "overrides": [
+    { "predicate": { "zam:filled": 1 }, "model": "zam:item/record_sleeve_filled" }
+  ]
+}

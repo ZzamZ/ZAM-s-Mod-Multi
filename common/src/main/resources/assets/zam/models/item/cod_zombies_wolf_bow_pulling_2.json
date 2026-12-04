@@ -1,0 +1,4 @@
+{
+  "parent": "zam:item/cod_zombies_wolf_bow",
+  "textures": { "layer0": "zam:item/cod_zombies_wolf_bow_pulling_2" }
+}

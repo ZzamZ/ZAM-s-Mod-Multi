@@ -1,0 +1,25 @@
+{
+  "angry_texture": "zam:entity/wolf/wolf_honey_angry",
+  "biomes": "#zam:dappled_forest",
+  "tame_texture": "zam:entity/wolf/wolf_honey_tame",
+  "wild_texture": "zam:entity/wolf/wolf_honey",
+  "assets": {
+    "angry": "zam:entity/wolf/wolf_honey_angry",
+    "tame": "zam:entity/wolf/wolf_honey_tame",
+    "wild": "zam:entity/wolf/wolf_honey"
+  },
+  "baby_assets": {
+    "angry": "zam:entity/wolf/wolf_shaya_angry_baby",
+    "tame": "zam:entity/wolf/wolf_shaya_tame_baby",
+    "wild": "zam:entity/wolf/wolf_shaya_baby"
+  },
+  "spawn_conditions": [
+    {
+      "condition": {
+        "type": "minecraft:biome",
+        "biomes": "#zam:dappled_forest"
+      },
+      "priority": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "comparator_output": 8,
+  "description": {
+    "translate": "jukebox_song.zam.halo_peril"
+  },
+  "length_in_seconds": 166.0,
+  "sound_event": {
+    "sound_id": "zam:halo.peril"
+  }
+}

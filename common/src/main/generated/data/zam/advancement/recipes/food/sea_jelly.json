@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sea_jelly_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "zam:sea_jelly_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "zam:sea_jelly"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_sea_jelly_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "zam:sea_jelly"
+    ]
+  }
+}

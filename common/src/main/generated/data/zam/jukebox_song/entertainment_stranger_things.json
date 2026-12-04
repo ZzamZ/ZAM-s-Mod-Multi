@@ -1,0 +1,10 @@
+{
+  "comparator_output": 1,
+  "description": {
+    "translate": "jukebox_song.zam.entertainment_stranger_things"
+  },
+  "length_in_seconds": 53.0,
+  "sound_event": {
+    "sound_id": "zam:entertainment.stranger_things"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "zam:item/undertale_gaster_blaster",
+  "textures": { "layer0": "zam:item/undertale_gaster_blaster_pulling_0" }
+}

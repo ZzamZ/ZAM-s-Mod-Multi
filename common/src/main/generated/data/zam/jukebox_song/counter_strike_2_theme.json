@@ -1,0 +1,10 @@
+{
+  "comparator_output": 3,
+  "description": {
+    "translate": "jukebox_song.zam.counter_strike_2_theme"
+  },
+  "length_in_seconds": 209.0,
+  "sound_event": {
+    "sound_id": "zam:counter_strike.2_theme"
+  }
+}

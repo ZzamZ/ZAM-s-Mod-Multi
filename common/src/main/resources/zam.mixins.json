@@ -1,12 +1,28 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "com.example.examplemod.mixin",
+  "package": "net.ron.zam.mixin",
   "refmap": "${mod_id}.refmap.json",
-  "compatibilityLevel": "JAVA_18",
-  "mixins": [],
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BowSoundMixin",
+    "DoubleCatchFishingHookMixin",
+    "FishingHookSoundMixin",
+    "FishingRodSoundMixin",
+    "ItemCosmeticMixin",
+    "ItemStackCosmeticMixin",
+    "JukeboxBlockEntityMixin",
+    "JukeboxBlockMixin",
+    "LivingEntityMixin",
+    "MaceAttackSoundMixin",
+    "MaceSoundMixin",
+    "ReelingFishingHookMixin",
+    "ShovelItemAccessor"
+  ],
   "client": [
-    "net.ron.zam.mixin.MixinMinecraft"
+    "AbstractContainerScreenAccessor",
+    "HumanoidArmorLayerCosmeticMixin",
+    "ParrotMixin"
   ],
   "server": [],
   "injectors": {

@@ -1,0 +1,4 @@
+{
+  "parent": "zam:item/halo_needler",
+  "textures": { "layer0": "zam:item/halo_needler_pulling_2" }
+}

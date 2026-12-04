@@ -17,10 +17,14 @@
     "entrypoints": {
         "main": [
             "net.ron.zam.ZAMModFabric"
+        ],
+        "client": ["net.ron.zam.ZAMModFabricClient"],
+        "fabric-datagen": [
+            "net.ron.zam.ZAMModDataGenerator"
         ]
     },
     "mixins": [
-        "zam.mixins.json"
+        "zam.mixins.json", "zam.fabric.mixins.json"
     ],
     "depends": {
         "fabricloader": ">=${fabric_loader_version}",

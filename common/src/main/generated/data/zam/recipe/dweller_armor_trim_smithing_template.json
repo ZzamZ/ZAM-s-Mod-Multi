@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "minecraft:stone"
+    },
+    "d": {
+      "item": "zam:dweller_armor_trim_smithing_template"
+    }
+  },
+  "pattern": [
+    "DdD",
+    "DSD",
+    "DDD"
+  ],
+  "result": {
+    "count": 2,
+    "id": "zam:dweller_armor_trim_smithing_template"
+  }
+}

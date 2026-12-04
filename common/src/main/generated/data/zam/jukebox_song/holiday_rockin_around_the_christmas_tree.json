@@ -1,0 +1,10 @@
+{
+  "comparator_output": 10,
+  "description": {
+    "translate": "jukebox_song.zam.holiday_rockin_around_the_christmas_tree"
+  },
+  "length_in_seconds": 128.0,
+  "sound_event": {
+    "sound_id": "zam:holiday.rockin_around_the_christmas_tree"
+  }
+}

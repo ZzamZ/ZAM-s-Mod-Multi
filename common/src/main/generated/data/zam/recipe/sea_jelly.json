@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "zam:sea_jelly_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "zam:sea_jelly"
+  }
+}
